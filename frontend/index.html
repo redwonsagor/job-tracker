@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobTracker</title>
+    <link rel="stylesheet" href="/frontend/style.css">
+</head>
+
+<body>
+
+    <h1>JobTracker</h1>
+    <p>Find your next opportunity.</p>
+
+    <div class="search-container">
+
+        <label for="keywords">Keywords</label>
+        <input type="text" id="keywords"
+               placeholder="Werkstudent, Working Student, Intern">
+
+        <label for="location">Location</label>
+        <input type="text" id="location"
+               placeholder="Hamburg">
+
+        <button id="searchButton">Search Jobs</button>
+
+    </div>
+
+    <p id="status"></p>
+
+    <div id="results"></div>
+
+    <script src="/frontend/script.js"></script>
+
+</body>
+</html>
