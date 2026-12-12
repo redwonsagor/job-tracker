@@ -71,3 +71,8 @@ button:disabled {
     margin-top: 25px;
     font-weight: bold;
 }
+
+.matched-keywords {
+    color: #15803d;
+    font-weight: 600;
+}
