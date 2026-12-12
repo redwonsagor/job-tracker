@@ -1,7 +1,7 @@
 from fastapi import FastAPI
-from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
-from main import search_jobs
+from fastapi.staticfiles import StaticFiles
+from database import search_database
 
 app = FastAPI()
 
@@ -17,14 +17,13 @@ def home():
 def search(keywords: str, location: str = ""):
 
     keyword_list = [
-        keyword.strip()
-        for keyword in keywords.split(",")
-        if keyword.strip()
+        k.strip() for k in keywords.split(",")
+        if k.strip()
     ]
 
-    results = search_jobs(keyword_list, location)
+    jobs = search_database(keyword_list, location.strip())
 
     return {
-        "total": len(results),
-        "jobs": results
+        "total": len(jobs),
+        "jobs": jobs
     }
